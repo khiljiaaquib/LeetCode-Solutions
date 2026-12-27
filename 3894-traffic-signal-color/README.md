@@ -2,5 +2,5 @@
 
 Difficulty: Easy  
 Language: C++  
-Submitted: 2026-12-27T08:20:26.000Z  
+Submitted: 2026-12-27T13:02:00.000Z  
 LeetCode: https://leetcode.com/problems/traffic-signal-color/
