@@ -2,5 +2,5 @@
 
 Difficulty: Medium  
 Language: C++  
-Submitted: 2026-12-29T19:23:31.000Z  
+Submitted: 2026-12-31T16:46:10.000Z  
 LeetCode: https://leetcode.com/problems/letter-case-permutation/
